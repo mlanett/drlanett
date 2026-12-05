@@ -1,0 +1,20 @@
+---
+layout: default
+---
+<section class="page-header">
+  <div class="wrap">
+    <h1>{{ page.heading | default: page.title }}</h1>
+    {%- if page.lede %}
+    <p class="lede">{{ page.lede }}</p>
+    {%- endif %}
+  </div>
+</section>
+
+<div class="wrap section layout-2">
+  <article class="content prose">
+{{ content }}
+  </article>
+  <aside>
+    {% include visit-card.html %}
+  </aside>
+</div>
