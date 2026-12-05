@@ -65,7 +65,7 @@ description: "Conditions treated by Albany chiropractor Dr. Jennifer Lanett, D.C
 
 If you're not sure whether chiropractic can help you, call Dr. Lanett to discuss your condition. She offers a complimentary 10-minute phone consultation to guide you and talk about your particular case. You can reach her at [{{ site.data.office.phone }}](tel:{{ site.data.office.phone_e164 }}).
 
-Please read our [disclaimer](/download.htm#disclaimer).
+Please read our [disclaimer](/disclaimer.htm).
 
 ## Headaches {#headaches}
 

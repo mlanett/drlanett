@@ -13,7 +13,6 @@ description: "What to expect at your first visit with Dr. Jennifer Lanett, D.C. 
 * [Fees](#fees)
 * [Free phone consultation](#complimentary)
 * [Your first visit](#first)
-* [Patient forms](#forms)
 {: .toc}
 
 ![The treatment room](/images/Office_June_2007.jpg){: .float-photo}
@@ -53,7 +52,7 @@ Patients of all ages have experienced the benefits of chiropractic care with Dr.
 
 ## Office hours {#hours}
 
-The practice is open Tuesday through Friday, and Saturday mornings. New patients and emergency appointments are accommodated as fast as possible. Please call to schedule an appointment with Dr. Lanett at [{{ site.data.office.phone }}](tel:{{ site.data.office.phone_e164 }}).
+The practice is open Tuesday through Friday. New patients and emergency appointments are accommodated as fast as possible. Please call or text to schedule an appointment with Dr. Lanett at [{{ site.data.office.phone }}](tel:{{ site.data.office.phone_e164 }}).
 
 {% include hours.html %}
 
@@ -71,7 +70,7 @@ Your first visit will take approximately one hour. Follow-up visits are 30 minut
 
 ### Brief paperwork
 
-When you arrive, there will be some brief paperwork to fill out. See [patient forms](/download.htm).
+When you arrive, there will be some brief paperwork to fill out.
 
 ### History and examination
 
@@ -97,6 +96,3 @@ Dr. Lanett encourages active participation in your health care beyond the specif
 
 You will be given a convenient appointment time for your follow-up visit, to monitor your progress.
 
-## Patient forms {#forms}
-
-Before your first visit, you may want to read and fill out the new patient forms. See [patient forms](/download.htm) for details.

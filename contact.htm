@@ -10,9 +10,9 @@ description: Call 510-644-4414 or email Dr. Jennifer Lanett, D.C. Office at 828 
     <p class="lede">Dr. Lanett welcomes questions by phone, email or in person. Emails are returned within two business days.</p>
     <div class="buttons">
       <a class="button" href="tel:{{ o.phone_e164 }}">Call {{ o.phone }}</a>
+      <a class="button secondary" href="sms:{{ o.phone_e164 }}">Text {{ o.phone }}</a>
       <a class="button secondary" href="mailto:{{ o.email }}">Email {{ o.email }}</a>
     </div>
-    <p class="small muted">The office phone is a landline, so it can't receive texts.</p>
   </div>
 </section>
 
@@ -41,17 +41,5 @@ description: Call 510-644-4414 or email Dr. Jennifer Lanett, D.C. Office at 828 
     <iframe class="map" title="Map of {{ o.street }}, {{ o.city }}" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
       src="https://www.google.com/maps?q={{ o.maps_query }}&amp;output=embed"></iframe>
 
-    <div class="card" style="margin-top:1rem">
-      <h2>Health newsletter</h2>
-      <p>Keep up to date with the constantly changing field of complementary health care. <a href="mailto:{{ o.email }}?subject=Newsletter%20signup">Email us</a> to sign up.</p>
-    </div>
-    <div class="card" style="margin-top:1rem">
-      <h2>Refer a friend</h2>
-      <p><a href="mailto:?subject=Dr.%20Jennifer%20Lanett%2C%20Chiropractor&amp;body=I%20thought%20you%20might%20like%20Dr.%20Lanett%3A%20https%3A%2F%2Fdrlanett.com">Email a friend</a> about Dr. Lanett.</p>
-    </div>
-    <div class="card" style="margin-top:1rem">
-      <h2>New patients</h2>
-      <p>Save time at your first visit: <a href="/download.htm">download the intake forms</a> and bring them with you.</p>
-    </div>
   </aside>
 </div>
