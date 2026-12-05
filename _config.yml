@@ -1,0 +1,13 @@
+title: Chiropractic Naturally
+tagline: Dr. Jennifer Lanett, D.C.
+description: Gentle, low-force Activator chiropractic and digestive health care in Albany and North Berkeley, California.
+url: https://drlanett.com
+lang: en
+
+# Keep the old site's pages and files exactly as they are; only pages with
+# front matter use the new layout.
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

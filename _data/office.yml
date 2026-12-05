@@ -1,0 +1,40 @@
+# One place for the practice's contact details. Used by the header, footer,
+# contact page and the structured data that search engines read.
+name: Chiropractic Naturally
+doctor: Dr. Jennifer Lanett, D.C.
+phone: 510-644-4414
+phone_e164: "+15106444414"
+email: info@drlanett.com
+street: 828 San Pablo Ave., Suite 107
+city: Albany
+region: CA
+postal_code: "94706"
+landmark: One block north of Solano Ave.
+maps_query: 828+San+Pablo+Ave+Suite+107,+Albany,+CA+94706
+facebook: https://www.facebook.com/drlanett
+hours:
+  - day: Tuesday
+    abbr: Tu
+    opens: "10:00"
+    closes: "17:30"
+    label: 10:00 am – 5:30 pm
+  - day: Wednesday
+    abbr: We
+    opens: "12:00"
+    closes: "18:30"
+    label: 12:00 pm – 6:30 pm
+  - day: Thursday
+    abbr: Th
+    opens: "10:00"
+    closes: "17:30"
+    label: 10:00 am – 5:30 pm
+  - day: Friday
+    abbr: Fr
+    opens: "10:00"
+    closes: "17:30"
+    label: 10:00 am – 5:30 pm
+  - day: Saturday
+    abbr: Sa
+    opens: "09:00"
+    closes: "12:30"
+    label: 9:00 am – 12:30 pm

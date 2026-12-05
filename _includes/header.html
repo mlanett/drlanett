@@ -1,0 +1,30 @@
+{%- assign o = site.data.office -%}
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="/">
+      {% include lotus.svg %}
+      <span class="brand-text">
+        <span class="brand-name">{{ site.title }}</span>
+        <span class="brand-sub">{{ o.doctor }}</span>
+      </span>
+    </a>
+    <a class="header-phone" href="tel:{{ o.phone_e164 }}">
+      <span class="label">Appointments</span>
+      <span class="number">{{ o.phone }}</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden>
+      <span class="nav-toggle-bars" aria-hidden="true"></span>
+      Menu
+    </button>
+  </div>
+  <nav id="site-nav" class="site-nav" aria-label="Main">
+    <ul class="wrap">
+      {%- for item in site.data.nav %}
+      {%- assign here = false -%}
+      {%- if page.url == item.url or item.url == '/' and page.url == '/index.html' %}{% assign here = true %}{% endif %}
+      <li><a href="{{ item.url }}"{% if here %} aria-current="page"{% endif %}>{{ item.title }}</a></li>
+      {%- endfor %}
+    </ul>
+  </nav>
+</header>
