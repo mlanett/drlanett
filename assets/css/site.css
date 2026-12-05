@@ -140,7 +140,7 @@ h3 { font-size: 1.2rem; margin: 1.4em 0 0.4em; }
 /* Sticky call / directions bar on phones */
 .action-bar {
   position: fixed; left: 0; right: 0; bottom: 0; z-index: 5;
-  display: grid; grid-template-columns: repeat(3, 1fr);
+  display: grid; grid-template-columns: repeat(4, 1fr);
   background: var(--teal-dark); box-shadow: 0 -2px 12px rgba(0,0,0,0.15);
   padding-bottom: env(safe-area-inset-bottom);
 }
@@ -150,7 +150,7 @@ h3 { font-size: 1.2rem; margin: 1.4em 0 0.4em; }
 /* Tablet and up */
 @media (min-width: 40rem) {
   .cards { grid-template-columns: repeat(2, 1fr); }
-  .footer-grid { grid-template-columns: repeat(3, 1fr); }
+  .footer-grid { grid-template-columns: repeat(4, 1fr); }
   .hero-grid { grid-template-columns: 1fr auto; }
   .portrait img { width: 220px; }
 }
