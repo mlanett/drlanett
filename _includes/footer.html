@@ -1,0 +1,29 @@
+{%- assign o = site.data.office -%}
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <section>
+      <h2>Visit</h2>
+      <p>{{ o.street }}<br>{{ o.city }}, {{ o.region }} {{ o.postal_code }}<br><span class="muted">{{ o.landmark }}</span></p>
+      <p><a href="https://www.google.com/maps/dir/?api=1&amp;destination={{ o.maps_query }}">Get directions</a></p>
+    </section>
+    <section>
+      <h2>Hours</h2>
+      {% include hours.html %}
+      <p class="muted small">By appointment. Hours may change around holidays.</p>
+    </section>
+    <section>
+      <h2>Contact</h2>
+      <p><a href="tel:{{ o.phone_e164 }}">{{ o.phone }}</a> <span class="muted">(phone and fax, landline: no texts)</span><br>
+        <a href="mailto:{{ o.email }}">{{ o.email }}</a></p>
+      <p><a href="{{ o.facebook }}">Facebook</a> · <span lang="es">Se habla español</span></p>
+    </section>
+  </div>
+  <div class="wrap footer-bottom">
+    <p>© 2006–{{ site.time | date: '%Y' }} {{ o.doctor }}</p>
+  </div>
+</footer>
+<div class="action-bar" role="region" aria-label="Quick contact">
+  <a href="tel:{{ o.phone_e164 }}">Call</a>
+  <a href="https://www.google.com/maps/dir/?api=1&amp;destination={{ o.maps_query }}">Directions</a>
+  <a href="mailto:{{ o.email }}">Email</a>
+</div>
