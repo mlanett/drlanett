@@ -9,7 +9,7 @@ description: "Meet Dr. Jennifer Lanett, D.C., Albany chiropractor since 2006 in 
 
 ## Holistic health approach
 
-![Dr. Jennifer Lanett](/images/Dr_Lanett_096_web.jpg){: .float-photo}
+![Dr. Jennifer Lanett](/images/dr-lanett.jpg){: .float-photo}
 
 Dr. Lanett believes in a safe, gentle and effective whole-body approach to treating illness and to wellness care. In addition to spinal alignment, she integrates exercise, diet and stress management into her treatment plans. She offers digestion analysis as a separate consultation, drawing on her training in enzyme nutrition from the Food Enzyme Institute.
 
