@@ -172,3 +172,25 @@ h3 { font-size: 1.2rem; margin: 1.4em 0 0.4em; }
   .site-nav, .action-bar, .nav-toggle, .skip-link, .map { display: none !important; }
   body { background: #fff; padding: 0; }
 }
+
+/* Inner pages */
+.page-header { background: linear-gradient(180deg, var(--teal-pale), var(--sand)); padding: 2rem 0 1rem; }
+.page-header h1 { margin-bottom: 0.3em; }
+.page-header .lede { font-size: 1.15rem; max-width: 44rem; margin: 0; }
+
+.prose h2 { scroll-margin-top: 1rem; }
+.prose h2:first-child { margin-top: 0; }
+.prose img.float-photo, .prose .float-photo img { float: right; width: 38%; max-width: 220px; margin: 0.3rem 0 1rem 1.25rem; border-radius: var(--radius); }
+.prose h2, .prose h3 { clear: both; }
+.prose blockquote { margin: 1.5rem 0; padding: 1rem 1.25rem; background: var(--paper); border-left: 4px solid var(--teal); border-radius: 0 var(--radius) var(--radius) 0; }
+.prose blockquote p:last-child { margin-bottom: 0; }
+.prose blockquote cite { display: block; font-style: normal; color: var(--muted); margin-top: 0.5rem; }
+
+.toc { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 1rem 1.25rem 1rem 2.5rem; margin: 0 0 2rem; }
+.toc li { margin: 0.25rem 0; }
+
+.columns { columns: 9rem 3; column-gap: 1.5rem; font-size: 0.95rem; padding-left: 1.2rem; }
+.columns li { break-inside: avoid; margin: 0.15rem 0; }
+
+.testimonials { display: grid; gap: 1rem; }
+.testimonials blockquote { margin: 0; }

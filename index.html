@@ -49,21 +49,6 @@ description: Dr. Jennifer Lanett, D.C. offers gentle, low-force Activator chirop
   </div>
 
   <aside>
-    <div class="card">
-      <h2>Visit the office</h2>
-      <p>{{ o.street }}<br>{{ o.city }}, {{ o.region }} {{ o.postal_code }}<br><span class="muted">{{ o.landmark }}</span></p>
-      {% include hours.html %}
-      <p class="small muted">Chiropractic sessions are by appointment.</p>
-      <p><a href="/contact.htm">Directions, parking and transit</a></p>
-    </div>
-    <div class="card" style="margin-top:1rem">
-      <h2>New patients</h2>
-      <ul>
-        <li><a href="/about.htm">What to expect at your first visit</a></li>
-        <li><a href="/download.htm">Download intake forms</a></li>
-        <li><a href="/meetdoctor.htm">Meet Dr. Lanett</a></li>
-      </ul>
-    </div>
-    <img class="photo-strip" style="margin-top:1rem" src="/images/photo_04.jpg" width="604" height="120" alt="">
+    {% include visit-card.html %}
   </aside>
 </div>
