@@ -65,8 +65,6 @@ description: "Conditions treated by Albany chiropractor Dr. Jennifer Lanett, D.C
 
 If you're not sure whether chiropractic can help you, call Dr. Lanett to discuss your condition. She offers a complimentary 10-minute phone consultation to guide you and talk about your particular case. You can reach her at [{{ site.data.office.phone }}](tel:{{ site.data.office.phone_e164 }}).
 
-Please read our [disclaimer](/disclaimer.htm).
-
 ## Headaches {#headaches}
 
 Headaches can be excruciatingly painful and may severely limit your daily activities. There are several different kinds of headaches, and many can be relieved with proper conservative care. Often headaches are secondary to muscular contractions at the base of the head or degeneration of the cervical spine. Sometimes they are brought on or aggravated by certain foods in your diet.

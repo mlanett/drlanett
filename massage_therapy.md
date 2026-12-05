@@ -28,5 +28,3 @@ Pregnant women are more likely than the general population to have back pain, pu
 ## Safe, gentle treatment
 
 Chiropractic care with Dr. Lanett is very safe because treatment uses only the chiropractor's hands and a gentle adjusting instrument. An experienced, well-trained chiropractor can massage the tension out of tight muscles and then comfortably adjust any joints that are restricted. This restores function and leaves the body feeling pain-free.
-
-See also [pregnancy and back pain](/conditionstreated.htm#pregnancy) on the conditions page.
