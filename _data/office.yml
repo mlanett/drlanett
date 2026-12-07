@@ -10,7 +10,13 @@ city: Albany
 region: CA
 postal_code: "94706"
 landmark: One block north of Solano Ave.
+# Address-only search, kept for reference.
 maps_query: 828+San+Pablo+Ave+Suite+107,+Albany,+CA+94706
+# The practice's own Google Maps listing (directions, reviews, photos).
+maps_url: https://maps.app.goo.gl/qMPyFVwgi9i13K7GA
+# What the embedded map on the contact page searches for: the business name
+# plus address, so the map and its "View larger map" link show the listing.
+maps_embed_query: Chiropractic+Naturally,+828+San+Pablo+Ave+Suite+107,+Albany,+CA+94706
 yelp: https://www.yelp.com/biz/dr-jennifer-lanett-dc-chiropractic-naturally-albany-4
 hours:
   - day: Tuesday
