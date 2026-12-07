@@ -4,7 +4,7 @@
     <section>
       <h2>Visit</h2>
       <p>{{ o.street }}<br>{{ o.city }}, {{ o.region }} {{ o.postal_code }}<br><span class="muted">{{ o.landmark }}</span></p>
-      <p><a href="https://www.google.com/maps/dir/?api=1&amp;destination={{ o.maps_query }}">Get directions</a></p>
+      <p><a href="https://www.google.com/maps/dir/?api=1&amp;destination={{ o.maps_query }}">Get directions</a> · <a href="{{ o.yelp }}">Reviews on Yelp</a></p>
     </section>
     <section>
       <h2>Hours</h2>
