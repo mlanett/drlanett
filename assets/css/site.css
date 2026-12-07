@@ -88,6 +88,7 @@ h3 { font-size: 1.2rem; margin: 1.4em 0 0.4em; }
 .hero-grid { display: grid; gap: 1.75rem; align-items: center; }
 .hero .eyebrow { text-transform: uppercase; letter-spacing: 0.08em; font-size: 0.8rem; font-weight: 600; color: var(--teal); margin: 0 0 0.6rem; }
 .hero .lede { font-size: 1.2rem; color: var(--ink); margin: 0 0 1.5rem; }
+.hero .lede .address { display: block; margin-top: 0.4rem; font-size: 1rem; color: var(--muted, inherit); }
 .portrait { margin: 0; justify-self: center; }
 .portrait img { display: block; width: 180px; border-radius: 50%; aspect-ratio: 1; object-fit: cover; object-position: 50% 20%; border: 5px solid #fff; box-shadow: 0 6px 24px rgba(0, 60, 75, 0.18); }
 
