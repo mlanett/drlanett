@@ -2,22 +2,21 @@
 layout: page
 permalink: /meetdoctor.htm
 title: "Meet Dr. Jennifer Lanett, D.C."
-heading: "Meet Dr. Lanett"
-lede: "A safe, gentle and effective whole-body approach to chiropractic and wellness care."
-description: "Meet Dr. Jennifer Lanett, D.C., Albany chiropractor since 2006 in the East Bay: Activator Method, Loomis Digestive Health Specialist, Webster Technique, fluent in Spanish."
+heading: "The Doctor Is In: Dr. Jennifer Lanett, D.C."
+description: "Meet Dr. Jennifer Lanett, D.C., Albany chiropractor: gentle whole-body care, Loomis Digestive Health Specialist since 2008, fluent in Spanish."
 ---
 
 ## Holistic health approach
 
-![Dr. Jennifer Lanett](/images/dr-lanett.jpg){: .float-photo}
+![Dr. Jennifer Lanett, smiling, seated on a bench outdoors](/images/dr-lanett-bench.jpg){: .float-photo}
 
-Dr. Lanett believes in a safe, gentle and effective whole-body approach to treating illness and to wellness care. In addition to spinal alignment, she integrates exercise, diet and stress management into her treatment plans. She offers digestion analysis as a separate consultation, drawing on her training in enzyme nutrition from the Food Enzyme Institute.
+Dr. Lanett believes in a safe, gentle &amp; effective whole-body approach for the treatment of illness and wellness care. In addition to spinal alignment, she integrates exercise, diet and stress management into her treatment plan. She offers digestion analysis as a separate consultation utilizing her training in enzyme nutrition from the Food Enzyme Institute.
 
-Dr. Lanett uses natural, drug-free methods to maintain your optimal health. As Thomas Edison put it, "The doctor of the future will give no medicine but will interest his patients in the care of the human frame, in diet, and in the cause and prevention of disease." She loves her work and enjoys helping others find health and balance in their lives.
+Dr. Lanett uses natural, drug-free methods to maintain your optimal health. As quoted by Thomas Edison, "The doctor of the future will give no medicine but will interest his patients in the care of the human frame, in diet, and in the cause and prevention of disease."
 
 ## Why she became a chiropractor
 
-Dr. Lanett chose chiropractic after first being a patient herself. A car accident left her with limited use of her right arm and shoulder for seven months, until her chiropractor fully restored it. Later, when her mother became ill with terminal cancer, she again found relief through chiropractic care, this time for emotional stress and physical tension. Her interest in holistic health grew, and she returned to school and earned her Doctorate of Chiropractic in 2001, so she could return the gift of helping others.
+Dr. Lanett chose chiropractic after personal experiences as a patient, first after being injured in a car accident. Her interest in holistic health grew, and she was awarded her Doctorate of Chiropractic in 2001.
 
 > **Why I am a Doctor of Chiropractic**
 >
@@ -31,26 +30,22 @@ Dr. Lanett chose chiropractic after first being a patient herself. A car acciden
 > Because every day I get to witness miracles.<br>
 > Because I know it's right.
 
-## Training
+## About her training
 
-Dr. Lanett earned a Bachelor of Science degree from Northern Illinois University in 1993, then studied for another four years for her Doctorate of Chiropractic (D.C.). In 2001 she graduated from the National University of Health Sciences, one of the nation's most academically respected chiropractic colleges. She then moved to California and worked in San Francisco for four years before moving her practice to Berkeley in 2006. She has completed advanced training with the Food Enzyme Institute and has been a Loomis Digestive Health Specialist since 2008.
+Dr. Lanett obtained a Bachelor of Science degree from Northern Illinois University before returning to school for another 4 years to pursue a Doctorate of Chiropractic Medicine (D.C.). In 2001, she graduated from the National University of Health Sciences, one of the nation's most academically respected chiropractic colleges. She has completed advanced training with the Food Enzyme Institute and has been a Loomis Digestive Health Specialist since 2008.
 
-She is certified by the National Board of Chiropractic Examiners, licensed by the California Board of Chiropractic Examiners, and held an appointment as a Qualified Medical Evaluator (QME) for the State for 10 years.
+She is licensed by the State of California Board of Chiropractic Examiners and has held appointment as a Qualified Medical Evaluator (QME) for the State. She is a member of the California Chiropractic Association.
 
-Dr. Lanett is a member of the California Chiropractic Association (CCA). She is past President and past Vice President of the CCA's Alameda district, and past Treasurer of its San Francisco district.
-
-She refines her practice through continuing education, and has completed additional studies in whiplash and brain injury trauma, food enzyme nutrition and digestive health, and pregnancy-related chiropractic care.
+She refines her practice through continuing education classes, and has completed additional studies in whiplash and brain injury trauma, food enzyme nutrition and digestive health, and pregnancy-related chiropractic care. She is now utilizing all her education to help her patients while practicing in the Bay Area of Northern California.
 
 ## Her interests
 
 ![Yoga mat and flowers](/images/mtd_interests_yoga.jpg){: .float-photo}
 
-Dr. Lanett has extensive experience treating musculoskeletal complaints in patients of all ages. She has helped improve agility in the feet, ankles and hips of dancers and runners, and the hands, wrists, forearms and shoulders of computer professionals, swimmers and baseball players. She brings relief to pregnant women, the elderly and children with gentle chiropractic care.
+Dr. Lanett has extensive experience in treating muscular and skeletal complaints and has helped patients of all ages. She has provided treatment to improve agility of dancers, runners, computer professionals, swimmers, and baseball players. She brings relief to pregnant women, the elderly, and children with gentle chiropractic care.
 
-She has a strong interest in naturally resolving digestive health issues such as heartburn, bloating, constipation and indigestion, and in nutrition, allergy and diet as parts of your health alongside structural care.
+She has a strong interest in naturally helping to resolve digestive health issues such as heartburn, bloating, constipation, and indigestion. She is interested in nutrition, allergy, and diet as components of your health alongside structural care.
 
-Beyond her professional work, Dr. Lanett has volunteered with many charitable organizations, including the Avon Foundation for Breast Cancer 3-Day Walk, the National Brain Tumor Foundation, San Francisco General Hospital's Cancer Awareness Resource Education (CARE) as a speaker, and feeding Berkeley's homeless with the Night on the Street Catholic Worker. She also leads a group on bee venom therapy for Lyme disease.
+In addition to her professional work, Dr. Lanett has an interest in the performing arts, gardening, yoga, swimming, and volunteering with a local rabbit rescue.
 
-She has an avid interest in the performing arts, is a student of yoga, a lifelong swimmer, and fluent in Spanish. Her other hobbies are beekeeping and playing the ukulele.
-
-*<span lang="es">La doctora habla español.</span>*
+*She is fluent in Spanish. <span lang="es">La doctora habla español.</span>*
