@@ -15,7 +15,7 @@ description: "What to expect at your first visit with Dr. Jennifer Lanett, D.C. 
 * [Your first visit](#first)
 {: .toc}
 
-![The treatment room](/images/Office_June_2007.jpg){: .float-photo}
+![The front desk at the office](/images/office-front-desk.jpg){: .float-photo}
 
 The office moved from Berkeley to Albany in 2017. It is at 828 San Pablo Ave., Suite 107, Albany, CA 94706.
 
