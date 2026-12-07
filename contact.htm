@@ -26,7 +26,7 @@ description: Call 510-644-4414 or email Dr. Jennifer Lanett, D.C. Office at 828 
     <p>{{ o.street }}<br>{{ o.city }}, {{ o.region }} {{ o.postal_code }}</p>
     <p>The office is on San Pablo Ave., one block north of Solano Ave., between the Beverages &amp; More store and the Albany Aquarium. It is across the street from Mechanics Bank, and 1½ blocks north of The Next Step footwear store.</p>
     <p class="buttons">
-      <a class="button" href="https://www.google.com/maps/dir/?api=1&amp;destination={{ o.maps_query }}">Get directions</a>
+      <a class="button" href="{{ o.maps_url }}">Get directions</a>
       <a class="button secondary" href="{{ o.yelp }}">Read our Yelp reviews</a>
     </p>
 
@@ -40,7 +40,8 @@ description: Call 510-644-4414 or email Dr. Jennifer Lanett, D.C. Office at 828 
 
   <aside>
     <iframe class="map" title="Map of {{ o.street }}, {{ o.city }}" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
-      src="https://www.google.com/maps?q={{ o.maps_query }}&amp;output=embed"></iframe>
+      src="https://www.google.com/maps?q={{ o.maps_embed_query }}&amp;output=embed"></iframe>
+    <p class="small"><a href="{{ o.maps_url }}">Open in Google Maps</a></p>
 
   </aside>
 </div>
