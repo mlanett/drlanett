@@ -11,6 +11,7 @@ region: CA
 postal_code: "94706"
 landmark: One block north of Solano Ave.
 maps_query: 828+San+Pablo+Ave+Suite+107,+Albany,+CA+94706
+yelp: https://www.yelp.com/biz/dr-jennifer-lanett-dc-chiropractic-naturally-albany-4
 hours:
   - day: Tuesday
     abbr: Tu

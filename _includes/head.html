@@ -36,6 +36,7 @@
     {"@type": "OpeningHoursSpecification", "dayOfWeek": "{{ h.day }}", "opens": "{{ h.opens }}", "closes": "{{ h.closes }}"}{% unless forloop.last %},{% endunless %}
     {%- endfor %}
   ],
+  "sameAs": ["{{ o.yelp }}"],
   "knowsLanguage": ["en", "es"]
 }
 </script>
